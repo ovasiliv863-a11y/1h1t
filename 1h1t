@@ -1,0 +1,12 @@
+class Player:
+    def __init__(self, name):
+        self.name = name
+        self.score = 0  # початкові бали
+
+    def add_score(self, points):
+        self.score += points
+        print(f"{self.name} отримав {points} балів. Всього: {self.score}")
+
+    def remove_score(self, points):
+        self.score -= points
+        print(f"{self.name} втратив {points} балів. Всього: {self.score}")
